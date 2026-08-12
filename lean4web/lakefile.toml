@@ -1,0 +1,11 @@
+name = "green52_log_counterexample_lean4web"
+version = "0.1.0"
+defaultTargets = ["Green52LogCounterexampleLean4Web"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.34.0-rc1"
+
+[[lean_lib]]
+name = "Green52LogCounterexampleLean4Web"

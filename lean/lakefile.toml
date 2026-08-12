@@ -1,0 +1,12 @@
+name = "green52_log_counterexample_fc"
+version = "0.1.0"
+defaultTargets = ["Green52LogCounterexampleFC"]
+
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures"
+rev = "8adf5b7d199d83d7c69d2f89d0e7327362ead98a"
+
+[[lean_lib]]
+name = "Green52LogCounterexampleFC"
+
